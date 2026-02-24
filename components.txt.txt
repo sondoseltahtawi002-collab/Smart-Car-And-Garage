@@ -1,0 +1,10 @@
+Arduino Uno
+L298N Motor Driver
+DC Motors
+Bluetooth Module HC-05
+Ultrasonic Sensors (HC-SR04)
+Servo Motor
+LCD 16x2 I2C
+Car Chassis
+Battery
+Jumper Wires
